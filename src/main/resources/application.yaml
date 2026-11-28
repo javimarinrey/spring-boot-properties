@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: spring-boot-properties
+
+  config:
+    import: optional:file:.env[.properties]
+
+
+
+app:
+  feature:
+    mensaje: "Hola"
+    max-intentos: 3
